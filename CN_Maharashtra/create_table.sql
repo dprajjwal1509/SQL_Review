@@ -1,0 +1,5 @@
+create database company_maharashtra;
+create table maharastra_company_data ( CIN varchar(50), CompanyName VARCHAR(200), CompanyROCcode VARCHAR(50), CompanyCategory VARCHAR(50), CompanySubCategory VAcompany_maharashtra=# create table maharastra_company_data ( CIN varchar(50), CompanyName VARCHAR(200), CompanyROCcode VARCHAR(50), CompanyCategory VARCHAR(50), CompanySubCategory VARCHAR(50), CompanyClass VARCHAR(50),AuthorizedCapital float, PaidupCapital float, CompanyRegistrationdate_date DATE,Registered_Office_Address VARCHAR(400), Listingstatus VARCHAR(50), CompanyStatus VARCHAR(50), CompanyStateCode VARCHAR(50), CompanyIndianForeignCompany VARCHAR(50), nic_code varchar(10), CompanyIndustrialClassification VARCHAR(100)));
+\copy maharastra_company_data from '/tmp/dataset.csv' DELIMITER ',' CSV HEADER;
+create table pincode (city varchar(50), pincode int, district varchar(50), state varchar(50), country varchar(50));
+\copy pincode from '/tmp/maharashtra_pincodes.csv' DELIMITER ',' CSV HEADER;

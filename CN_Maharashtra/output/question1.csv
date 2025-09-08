@@ -1,0 +1,6 @@
+capital_range,company_count
+<= 1L,242735
+1L to 10L,188239
+10L to 1Cr,79901
+1Cr to 10Cr,31527
+> 10Cr,11668
